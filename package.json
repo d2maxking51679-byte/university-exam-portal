@@ -1,0 +1,9 @@
+{
+  "name": "university-exam-portal",
+  "private": true,
+  "scripts": {
+    "migrate": "node scripts/migrate-project.js",
+    "serve": "node scripts/serve.js",
+    "check": "node scripts/check-project.js"
+  }
+}

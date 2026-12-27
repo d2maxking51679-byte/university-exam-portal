@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0e7a94">
+  <link rel="stylesheet" href="/styles.css">
+  <title>إدارة كلية طب الاسنان</title>
+  <style>
+    .admin-shell { max-width: 1080px; margin: 0 auto; padding: 14px; }
+    .admin-layout { display: grid; grid-template-columns: 280px minmax(0,1fr); gap: 12px; }
+    .panel { padding: 16px; }
+    .panel h2,.panel h3 { margin-top: 0; }
+    label { display: block; margin: 12px 0 6px; font-weight: 900; }
+    input, textarea, select {
+      width: 100%; border: 1px solid var(--border); border-radius: 10px;
+      background: var(--surface); color: var(--text); padding: 11px; font: inherit;
+    }
+    textarea { min-height: 90px; }
+    .row { display: grid; grid-template-columns: repeat(2,1fr); gap: 10px; }
+    .toolbar { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:12px; }
+    .full { width:100%; }
+    .notice-admin { margin-bottom:12px; padding:12px 16px; }
+    .question-row { border-top:1px solid var(--border); padding:12px 0; }
+    .question-row strong { display:block; line-height:1.7; }
+    .question-row small { color:var(--muted); }
+    .gate { min-height:70vh; display:grid; place-items:center; }
+    .gate-box { width:min(420px,100%); padding:24px; text-align:center; }
+    .gate-box input { text-align:center; font-size:18px; direction:ltr; }
+    .hidden { display:none !important; }
+    @media(max-width:780px){.admin-layout{grid-template-columns:1fr}.row{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header class="topbar glass">
+    <div class="brand">
+      <div class="brand-mark">🎓</div>
+      <div><strong id="facultyTitle">إدارة الكلية</strong><small>إضافة ومراجعة الأسئلة</small></div>
+    </div>
+    <a class="icon-button" href="/" title="فتح بوابة الطلاب">🏠</a>
+  </header>
+
+  <main class="admin-shell">
+    <section id="passwordGate" class="gate">
+      <div class="gate-box glass">
+        <h2>دخول مسؤول الكلية</h2>
+        <p id="gateText">أدخل كلمة سر الكلية</p>
+        <input id="passwordInput" type="password" autocomplete="current-password" placeholder="كلمة السر">
+        <button id="loginButton" class="primary full" type="button" style="margin-top:10px">دخول</button>
+      </div>
+    </section>
+
+    <section id="adminApp" class="hidden">
+      <div class="toolbar">
+        <button id="exportButton" class="primary" type="button">تنزيل JSON المراجعة</button>
+        <button id="publishButton" class="primary" type="button">نشر تحديث الكلية</button>
+        <button id="backupButton" class="secondary" type="button">نسخة احتياطية</button>
+        <button id="logoutButton" class="secondary" type="button">خروج</button>
+      </div>
+      <div id="adminMessage" class="notice-admin glass hidden"></div>
+      <div class="admin-layout">
+        <aside class="panel glass">
+          <h2>الأقسام والمقررات</h2>
+          <label>القسم</label>
+          <select id="departmentSelect"></select>
+          <label>المقرر</label>
+          <select id="courseSelect"></select>
+          <button id="addCourseButton" class="secondary full" type="button">+ مقرر جديد</button>
+        </aside>
+        <section class="panel glass">
+          <div class="row">
+            <div><label>اسم المقرر</label><input id="courseName" dir="auto"></div>
+            <div><label>رمز المقرر</label><input id="courseIcon" maxlength="4"></div>
+          </div>
+          <label>موعد الاختبار</label>
+          <input id="courseExam" type="date">
+
+          <label>المحاضرة</label>
+          <select id="lectureSelect"></select>
+          <button id="addLectureButton" class="secondary" type="button">+ محاضرة</button>
+
+          <div class="row">
+            <div><label>عنوان المحاضرة</label><input id="lectureTitle" dir="auto"></div>
+            <div><label>الوقت بالدقائق</label><input id="lectureMinutes" type="number" min="1"></div>
+          </div>
+
+          <h3>إضافة سؤال</h3>
+          <label>نص السؤال</label>
+          <textarea id="questionText" dir="auto"></textarea>
+          <div class="row">
+            <div><label>الخيار A</label><input id="option0" dir="auto"></div>
+            <div><label>الخيار B</label><input id="option1" dir="auto"></div>
+            <div><label>الخيار C</label><input id="option2" dir="auto"></div>
+            <div><label>الخيار D</label><input id="option3" dir="auto"></div>
+          </div>
+          <div class="row">
+            <div>
+              <label>الإجابة الصحيحة</label>
+              <select id="correctOption">
+                <option value="0">A</option><option value="1">B</option>
+                <option value="2">C</option><option value="3">D</option>
+              </select>
+            </div>
+            <div>
+              <label>الصعوبة</label>
+              <select id="difficulty">
+                <option value="easy">سهل</option>
+                <option value="medium" selected>متوسط</option>
+                <option value="hard">صعب</option>
+              </select>
+            </div>
+          </div>
+          <label>التفسير</label>
+          <textarea id="explanation" dir="auto"></textarea>
+          <label>المرجع أو رقم الشريحة</label>
+          <input id="reference" dir="auto">
+          <button id="addQuestionButton" class="primary" type="button" style="margin-top:12px">حفظ السؤال</button>
+
+          <h3>أسئلة المحاضرة</h3>
+          <div id="questionList"></div>
+        </section>
+      </div>
+    </section>
+  </main>
+  <script src="/admin/app.js"></script>
+</body>
+</html>

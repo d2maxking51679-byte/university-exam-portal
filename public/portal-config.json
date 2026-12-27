@@ -1,0 +1,5 @@
+{
+  "portalPasswordHash": "158a323a7ba44870f23d96f1516dd70aa48e9a72db4ebb026b0a89e212a208ab",
+  "collegePasswordHash": "c49c055e69fa9b68510b23f6014df539379fa8d785f40d175ea14137379feabf",
+  "firebaseDatabase": "https://usf-portal-88f7b-default-rtdb.europe-west1.firebasedatabase.app"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "بوابة الاختبارات الإلكترونية",
+  "short_name": "بوابة الاختبارات",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0e7a94",
+  "icons": []
+}
