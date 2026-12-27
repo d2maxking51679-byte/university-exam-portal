@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0e7a94">
+  <link rel="stylesheet" href="/styles.css">
+  <title>لوحة التحكم الرئيسية</title>
+  <style>
+    .owner-shell{max-width:1120px;margin:0 auto;padding:14px}.owner-grid{display:grid;grid-template-columns:300px 1fr;gap:12px}.owner-panel{padding:16px}.owner-panel h2,.owner-panel h3{margin-top:0}.owner-toolbar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}label{display:block;margin:10px 0 6px;font-weight:900}input,textarea,select{width:100%;border:1px solid var(--border);border-radius:10px;background:var(--surface);color:var(--text);padding:11px;font:inherit}textarea{min-height:110px}.row{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.tree{display:grid;gap:7px}.tree button{width:100%;text-align:right;border:1px solid var(--border);border-radius:10px;background:var(--surface);color:var(--text);padding:10px}.tree button.active{border-color:var(--primary);background:rgba(33,189,204,.12)}.gate{min-height:72vh;display:grid;place-items:center}.gate-box{width:min(420px,100%);padding:24px;text-align:center}.gate-box input{text-align:center;direction:ltr}.hidden{display:none!important}.question-row{border-top:1px solid var(--border);padding:10px 0}.question-row strong{display:block;line-height:1.7}@media(max-width:780px){.owner-grid{grid-template-columns:1fr}.row{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header class="topbar glass">
+    <div class="brand"><div class="brand-mark">👑</div><div><strong>لوحة التحكم الرئيسية</strong><small>المالك العام للبوابة</small></div></div>
+    <div class="top-actions"><a class="icon-button" href="/" title="بوابة الطلاب">🏠</a><a class="icon-button" href="/admin/" title="إدارة كلية">🏛</a></div>
+  </header>
+  <main class="owner-shell">
+    <section id="ownerGate" class="gate">
+      <div class="gate-box glass">
+        <h2>دخول المالك</h2>
+        <p id="ownerGateText">أدخل كلمة سر الإدارة الرئيسية</p>
+        <input id="ownerPassword" type="password" autocomplete="current-password" placeholder="كلمة السر">
+        <button id="ownerLogin" class="primary" type="button" style="width:100%;margin-top:10px">دخول</button>
+      </div>
+    </section>
+    <section id="ownerApp" class="hidden">
+      <div class="owner-toolbar">
+        <button id="importButton" class="secondary" type="button">استيراد مشروع JSON</button>
+        <button id="exportButton" class="primary" type="button">تنزيل مشروع البوابة</button>
+        <button id="publishButton" class="primary" type="button">نشر التحديث للطلاب</button>
+        <button id="logoutOwner" class="secondary" type="button">خروج</button>
+        <input id="importFile" type="file" accept=".json,application/json" hidden>
+      </div>
+      <div id="ownerMessage" class="notice glass hidden"></div>
+      <div class="owner-grid">
+        <aside class="owner-panel glass">
+          <h2>هيكل البوابة</h2>
+          <label>الكليات</label>
+          <div id="facultyTree" class="tree"></div>
+          <button id="addFaculty" class="primary" type="button" style="width:100%;margin-top:8px">+ كلية</button>
+          <label>الأقسام</label>
+          <div id="departmentTree" class="tree"></div>
+          <button id="addDepartment" class="secondary" type="button" style="width:100%;margin-top:8px">+ قسم</button>
+          <label>المقررات</label>
+          <div id="courseTree" class="tree"></div>
+          <button id="addCourse" class="secondary" type="button" style="width:100%;margin-top:8px">+ مقرر</button>
+        </aside>
+        <section class="owner-panel glass">
+          <h2>بيانات العنصر المحدد</h2>
+          <div class="row">
+            <div><label id="nameLabel">اسم العنصر</label><input id="selectedName" dir="auto"></div>
+            <div><label>الرمز</label><input id="selectedIcon" maxlength="4"></div>
+          </div>
+          <div id="courseEditor" class="hidden">
+            <label>موعد الاختبار</label><input id="courseExam" type="date">
+            <label>المحاضرة</label><select id="lectureSelect"></select>
+            <button id="addLecture" class="secondary" type="button">+ محاضرة</button>
+            <div class="row">
+              <div><label>عنوان المحاضرة</label><input id="lectureTitle" dir="auto"></div>
+              <div><label>الوقت بالدقائق</label><input id="lectureMinutes" type="number" min="1"></div>
+            </div>
+            <h3>إضافة سؤال</h3>
+            <label>نص السؤال</label><textarea id="questionText" dir="auto"></textarea>
+            <div class="row">
+              <div><label>الخيار A</label><input id="option0" dir="auto"></div>
+              <div><label>الخيار B</label><input id="option1" dir="auto"></div>
+              <div><label>الخيار C</label><input id="option2" dir="auto"></div>
+              <div><label>الخيار D</label><input id="option3" dir="auto"></div>
+            </div>
+            <div class="row">
+              <div><label>الإجابة الصحيحة</label><select id="correct"><option value="0">A</option><option value="1">B</option><option value="2">C</option><option value="3">D</option></select></div>
+              <div><label>الصعوبة</label><select id="difficulty"><option value="easy">سهل</option><option value="medium" selected>متوسط</option><option value="hard">صعب</option></select></div>
+            </div>
+            <label>التفسير</label><textarea id="explanation" dir="auto"></textarea>
+            <label>المرجع</label><input id="reference" dir="auto">
+            <button id="saveQuestion" class="primary" type="button" style="margin-top:10px">حفظ السؤال</button>
+            <h3>أسئلة المحاضرة</h3><div id="questionList"></div>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+  <script src="/owner/app.js"></script>
+</body>
+</html>

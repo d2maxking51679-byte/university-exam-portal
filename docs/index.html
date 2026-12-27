@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0e7a94">
+  <meta name="description" content="بوابة الاختبارات الإلكترونية للمقررات الجامعية">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="stylesheet" href="/styles.css">
+  <title>بوابة الاختبارات</title>
+</head>
+<body>
+  <section id="loginView" class="overlay" style="z-index:60">
+    <div class="dialog glass" style="max-width:420px">
+      <div class="brand-mark" style="margin:0 auto 10px">🎓</div>
+      <h2 id="loginTitle">بوابة الاختبارات الإلكترونية</h2>
+      <p id="loginSubtitle">أدخل رمز بوابة الطالب للدخول</p>
+      <input id="portalPassword" type="password" autocomplete="current-password"
+             style="width:100%;padding:14px;border-radius:12px;border:1px solid var(--border);background:var(--surface);color:var(--text);font:inherit;text-align:center"
+             placeholder="رمز الدخول">
+      <div id="loginError" style="color:var(--bad);font-weight:900;margin-top:8px" hidden>رمز الدخول غير صحيح</div>
+      <button id="loginButton" class="primary full" type="button" style="margin-top:12px">دخول البوابة</button>
+    </div>
+  </section>
+
+  <section id="updateView" class="notice glass" hidden style="position:fixed;top:82px;right:14px;left:14px;z-index:40;text-align:center">
+    <strong>تم تحديث بوابة الطلاب</strong>
+    <button id="reloadUpdateButton" class="secondary" type="button" style="margin-right:8px">تحديث الصفحة</button>
+  </section>
+
+  <header class="topbar glass">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">🎓</div>
+      <div>
+        <strong id="portalName">بوابة الاختبارات</strong>
+        <small id="portalUniversity"></small>
+      </div>
+    </div>
+    <div class="top-actions">
+      <button class="icon-button" id="themeButton" type="button" title="تبديل الوضع">🌙</button>
+      <button class="icon-button" id="installButton" type="button" title="تثبيت التطبيق" hidden>⬇</button>
+    </div>
+  </header>
+
+  <main class="shell">
+    <div id="notice" class="notice glass" hidden></div>
+    <nav id="breadcrumb" class="breadcrumb" hidden></nav>
+
+    <section id="homeView" class="view">
+      <div id="facilityGrid" class="card-grid"></div>
+    </section>
+
+    <section id="courseView" class="view" hidden>
+      <div id="courseHeader" class="page-header glass"></div>
+      <div id="lectureGrid" class="lecture-grid"></div>
+    </section>
+
+    <section id="quizView" class="view" hidden>
+      <div class="quiz-layout">
+        <aside class="question-map glass">
+          <h3>خريطة الأسئلة</h3>
+          <div id="questionMap" class="question-grid"></div>
+          <div class="map-legend">
+            <span><i class="legend-current"></i> حالي</span>
+            <span><i class="legend-answered"></i> مجاب</span>
+            <span><i class="legend-marked"></i> مراجعة</span>
+          </div>
+        </aside>
+
+        <article class="quiz-card glass">
+          <div class="quiz-meta">
+            <span id="questionCounter"></span>
+            <span id="timerBadge" hidden></span>
+            <span id="answeredCounter"></span>
+          </div>
+          <div class="progress"><i id="progressBar"></i></div>
+          <h2 id="questionText"></h2>
+          <div id="options"></div>
+          <div id="explanation" class="explanation" hidden></div>
+          <div class="quiz-actions">
+            <button id="previousButton" class="secondary" type="button">السابق</button>
+            <button id="markButton" class="secondary" type="button">🚩 مراجعة</button>
+            <button id="nextButton" class="primary" type="button">التالي</button>
+            <button id="finishButton" class="danger" type="button" hidden>إنهاء الاختبار</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="modeView" class="overlay" hidden>
+      <div class="dialog glass">
+        <h2 id="modeTitle"></h2>
+        <p id="modeSubtitle"></p>
+        <div id="modeOptions" class="mode-options"></div>
+        <button id="practiceButton" class="mode-card" type="button">
+          <strong>وضع التدريب</strong>
+          <small>تعرف الإجابة والتفسير فورًا</small>
+        </button>
+        <button id="testButton" class="mode-card" type="button">
+          <strong>وضع الاختبار</strong>
+          <small>النتيجة والتصحيح عند النهاية</small>
+        </button>
+        <button id="closeModeButton" class="secondary full" type="button">إلغاء</button>
+      </div>
+    </section>
+
+    <section id="resultView" class="overlay" hidden>
+      <div class="dialog result-dialog glass">
+        <h2>تقرير الأداء</h2>
+        <div id="resultCircle" class="result-circle"><strong id="resultPercent">0%</strong></div>
+        <p id="resultMessage"></p>
+        <div class="stats-grid">
+          <div><small>صحيح</small><strong id="correctCount">0</strong></div>
+          <div><small>خطأ</small><strong id="wrongCount">0</strong></div>
+          <div><small>بدون إجابة</small><strong id="emptyCount">0</strong></div>
+          <div><small>الوقت المستغرق</small><strong id="timeSpent">0د 0ث</strong></div>
+        </div>
+        <div class="result-actions">
+          <button id="reviewButton" class="primary" type="button">مراجعة الإجابات</button>
+          <button id="retryWrongButton" class="secondary" type="button" hidden>إعادة الأخطاء</button>
+          <button id="restartButton" class="secondary" type="button">إعادة الاختبار</button>
+          <button id="resultHomeButton" class="secondary" type="button">الصفحة الرئيسية</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="reviewView" class="overlay" hidden>
+      <div class="dialog review-dialog glass">
+        <div class="review-head">
+          <h2>مراجعة الإجابات</h2>
+          <button id="closeReviewButton" class="secondary" type="button">رجوع للنتيجة</button>
+        </div>
+        <div id="reviewList"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast" hidden></div>
+  <script src="/app.js?v=4"></script>
+</body>
+</html>

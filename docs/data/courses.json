@@ -1,0 +1,1356 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-27T22:55:31.109Z",
+  "name": "بوابة الاختبارات الإلكترونية",
+  "university": "جامعة العلوم والتكنولوجيا",
+  "notice": "",
+  "faculties": [
+    {
+      "id": "f9zkrjpmv",
+      "name": "كلية طب الاسنان",
+      "icon": "",
+      "departments": [
+        {
+          "id": "d1yrvfpmw",
+          "facultyId": "f9zkrjpmv",
+          "name": "طب اسنان",
+          "icon": "",
+          "subjects": [
+            {
+              "name": "بوابة اختبارات تشريح الرأس والعنق",
+              "icon": "",
+              "exam": "",
+              "departmentId": "d1yrvfpmw",
+              "lectures": [
+                {
+                  "id": "d1yrvfpmw-1",
+                  "title": "كويز 1",
+                  "minutes": null,
+                  "questions": [
+                    {
+                      "id": "d1yrvfpmw-1-1",
+                      "question": "1 Which one of the following statements concerning the communications of the pterygopalatine fossa is TRUE?",
+                      "options": [
+                        "It communicates with the orbit through the superior orbital fissure.",
+                        "It communicates with the middle cranial fossa through the foramen ovale.",
+                        "It communicates with the nasal cavity through the sphenopalatine foramen.",
+                        "It communicates with the infratemporal fossa through the greater palatine canal.",
+                        "It communicates with the oral cavity through the pterygomaxillary fissure."
+                      ],
+                      "correct": 2,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-1-2",
+                      "question": "2 Which one of the following statements concerning the trigeminal nerve is FALSE?",
+                      "options": [
+                        "It is the largest cranial nerve and consists of ophthalmic, maxillary, and mandibular divisions.",
+                        "It provides principal sensory innervation to the face and scalp anterior to the vertex.",
+                        "V1 passes through the superior orbital fissure.",
+                        "V2 passes through the foramen ovale.",
+                        "V3 provides both sensory and motor functions."
+                      ],
+                      "correct": 3,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-1-3",
+                      "question": "3 Which one of the following statements concerning the dangerous area of the face is FALSE?",
+                      "options": [
+                        "It includes the nose and upper lip.",
+                        "Facial veins are valveless and communicate with the superior and inferior ophthalmic veins.",
+                        "It is bounded superiorly by the nasion.",
+                        "Infections in this region are prevented from spreading intracranially by the ophthalmic veins.",
+                        "Furuncles and facial abscesses in this region should be treated promptly due to cavernous sinus thrombosis risk."
+                      ],
+                      "correct": 3,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-1-4",
+                      "question": "4 Which one of the following structures is NOT a content of the pterygopalatine fossa?",
+                      "options": [
+                        "Maxillary nerve (V2).",
+                        "Pterygopalatine ganglion.",
+                        "Ciliary ganglion.",
+                        "Terminal part of the maxillary artery.",
+                        "Ganglionic branches connecting the ganglion with V2."
+                      ],
+                      "correct": 2,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-1-5",
+                      "question": "5 Which one of the following statements concerning the buccinator muscle is FALSE?",
+                      "options": [
+                        "It forms the muscular framework/wall of the cheek.",
+                        "It is related superficially to the facial artery, buccal fat pad, and buccal lymph nodes.",
+                        "The parotid duct crosses the masseter and pierces the buccinator to enter the oral cavity.",
+                        "Paralysis leads to accumulation of food within the vestibule of the mouth.",
+                        "The anterior facial vein is not related superficial to the muscle; the common facial vein is."
+                      ],
+                      "correct": 4,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-1-6",
+                      "question": "6 Which one of the following statements concerning the pterygopalatine fossa communications is FALSE?",
+                      "options": [
+                        "Foramen rotundum connects to the middle cranial fossa.",
+                        "Sphenopalatine foramen connects to the nasal cavity.",
+                        "Inferior orbital fissure connects to the orbit.",
+                        "Palatine canals communicate with the oral cavity.",
+                        "Pterygomaxillary fissure connects to the middle cranial fossa."
+                      ],
+                      "correct": 4,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-1-7",
+                      "question": "7 Which one of the following statements concerning the trigeminal nerve is TRUE?",
+                      "options": [
+                        "It provides exclusively sensory innervation to the face.",
+                        "Its mandibular division contains motor fibers that supply the muscles of mastication.",
+                        "The ophthalmic division is the largest of the three divisions.",
+                        "The maxillary nerve passes through the superior orbital fissure.",
+                        "Areas over the parotid region are supplied by the maxillary nerve (V2)."
+                      ],
+                      "correct": 1,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-1-8",
+                      "question": "8 Which one of the following statements concerning the dangerous area of the face is TRUE?",
+                      "options": [
+                        "The lower lip is part of the dangerous area of the face.",
+                        "Ophthalmic veins drain into the pterygopalatine fossa.",
+                        "The dangerous area includes the nose and upper lip.",
+                        "Facial veins have valves that direct blood away from the cavernous sinus.",
+                        "It is bounded superiorly by the inferior orbital fissure."
+                      ],
+                      "correct": 2,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-1-9",
+                      "question": "9 Which one of the following statements concerning the pterygopalatine fossa contents is FALSE?",
+                      "options": [
+                        "V2 passes through the fossa.",
+                        "The pterygopalatine ganglion is suspended from V2.",
+                        "The terminal maxillary artery terminates within the fossa.",
+                        "The ciliary ganglion lies within the fossa between the optic nerve and lateral rectus muscle.",
+                        "It is an important distribution center for autonomic fibers."
+                      ],
+                      "correct": 3,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-1-10",
+                      "question": "10 Which one of the following statements concerning the buccinator muscle is TRUE?",
+                      "options": [
+                        "Its superficial relations include the masseter muscle posteriorly.",
+                        "It is pierced by the lingual nerve to enter the oral cavity.",
+                        "Paralysis causes food to accumulate in the pterygopalatine fossa.",
+                        "It is unrelated to facial vessels.",
+                        "The buccal fat pad lies deep to the oral mucosa rather than overlying the muscle."
+                      ],
+                      "correct": 0,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-1-11",
+                      "question": "11 Which one of the following statements concerning trigeminal nerve lesions is FALSE?",
+                      "options": [
+                        "They may cause facial sensory loss.",
+                        "They may cause impaired corneal reflexes.",
+                        "They may cause weakness of the muscles of mastication.",
+                        "Jaw deviation occurs toward the opposite (unaffected) side.",
+                        "Areas over the parotid region are supplied by the great auricular nerve (anterior rami of C2 & C3)."
+                      ],
+                      "correct": 3,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-1-12",
+                      "question": "12 Which one of the following statements concerning the pterygopalatine fossa communications is FALSE?",
+                      "options": [
+                        "It communicates with the middle cranial fossa through the foramen rotundum.",
+                        "It communicates with the nasal cavity through the sphenopalatine foramen.",
+                        "It communicates with the oral cavity through the greater and lesser palatine canals and foramina.",
+                        "It communicates with the orbit through the superior orbital fissure.",
+                        "It communicates with the infratemporal fossa through the pterygomaxillary fissure."
+                      ],
+                      "correct": 3,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-1-13",
+                      "question": "13 Which one of the following statements concerning the pterygopalatine ganglion is TRUE?",
+                      "options": [
+                        "It lies within the orbit between the optic nerve and lateral rectus muscle.",
+                        "It is implicated in hay fever (allergic rhinitis).",
+                        "It is NOT a content of the pterygopalatine fossa.",
+                        "Its parasympathetic fibers supply only the parotid gland.",
+                        "It receives its fibers exclusively from the foramen ovale."
+                      ],
+                      "correct": 1,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-1-14",
+                      "question": "14 Which one of the following statements concerning the dangerous area of the face is FALSE?",
+                      "options": [
+                        "It is bounded superiorly by the nasion.",
+                        "It includes the nose and the adjacent sides of the nose.",
+                        "It includes the lower lip.",
+                        "It communicates with the cavernous sinus through the superior and inferior ophthalmic veins.",
+                        "Infections arising in this region may spread intracranially."
+                      ],
+                      "correct": 2,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-1-15",
+                      "question": "15 Which one of the following statements concerning the buccinator muscle is FALSE?",
+                      "options": [
+                        "It is important in mastication and speech.",
+                        "It is related superficially to the facial artery.",
+                        "It is related superficially to the buccal fat pad.",
+                        "It is related superficially to the buccal lymph nodes.",
+                        "It is related superficially to the common facial vein."
+                      ],
+                      "correct": 4,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-1-16",
+                      "question": "16 Which one of the following statements concerning the trigeminal nerve is FALSE?",
+                      "options": [
+                        "The trigeminal nerve provides exclusively sensory innervation to the face.",
+                        "It supplies the scalp anterior to the vertex.",
+                        "It consists of three divisions: ophthalmic, maxillary, and mandibular.",
+                        "The ophthalmic division is the smallest of the three divisions.",
+                        "The maxillary nerve passes through the foramen rotundum."
+                      ],
+                      "correct": 0,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-1-17",
+                      "question": "17 Which one of the following statements concerning the clinical correlations of the pterygopalatine fossa is TRUE?",
+                      "options": [
+                        "Its numerous communications provide potential pathways for the spread of infection and malignant disease.",
+                        "Parasympathetic fibers passing through its ganglion supply the lower lip and nasion.",
+                        "Its communications prevent retrograde spread of infection.",
+                        "It is located superficial to the masseter muscle.",
+                        "It contains the ciliary ganglion as its main sensory relay."
+                      ],
+                      "correct": 0,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-1-18",
+                      "question": "18 Which one of the following statements concerning the superficial relations of the buccinator muscle is FALSE?",
+                      "options": [
+                        "Facial artery.",
+                        "Common facial vein.",
+                        "Buccal fat pad.",
+                        "Buccal lymph node.",
+                        "Masseter muscle posteriorly."
+                      ],
+                      "correct": 1,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-1-19",
+                      "question": "19 Which one of the following statements concerning the pterygopalatine fossa is FALSE?",
+                      "options": [
+                        "It is a small neurovascular space located deep to the maxilla.",
+                        "It contains the maxillary nerve (V2).",
+                        "Parasympathetic fibers passing through its ganglion supply the lacrimal gland and glands of the nasal cavity and palate.",
+                        "Its orbital communication is through the inferior orbital fissure.",
+                        "The pterygopalatine ganglion is located within the orbit."
+                      ],
+                      "correct": 4,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-1-20",
+                      "question": "20 Which one of the following statements concerning the trigeminal nerve divisions is TRUE?",
+                      "options": [
+                        "V1 passes through the foramen rotundum.",
+                        "V2 passes through the superior orbital fissure.",
+                        "V3 contains both sensory and motor fibers.",
+                        "V1 supplies the muscles of mastication.",
+                        "The great auricular nerve is the mandibular division (V3)."
+                      ],
+                      "correct": 2,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-1-21",
+                      "question": "21 Which one of the following statements concerning the dangerous area of the face is FALSE?",
+                      "options": [
+                        "Ophthalmic veins drain into the cavernous sinus.",
+                        "Retrograde spread of infection is enabled by valveless facial veins.",
+                        "The lower lip is excluded from the dangerous area of the face.",
+                        "The nasion forms the inferior boundary of the dangerous area.",
+                        "Infections may lead to cavernous sinus thrombosis."
+                      ],
+                      "correct": 3,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-1-22",
+                      "question": "22 Which one of the following statements concerning the buccinator muscle is FALSE?",
+                      "options": [
+                        "Paralysis of the buccinator muscle leads to accumulation of food within the vestibule of the mouth.",
+                        "The parotid duct pierces the buccinator to enter the oral cavity.",
+                        "The anterior facial vein is related superficial to the muscle.",
+                        "The masseter muscle lies anteriorly to the buccinator as a superficial relation.",
+                        "The buccal fat pad overlies the muscle."
+                      ],
+                      "correct": 3,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-1-23",
+                      "question": "23 Which one of the following statements concerning the pterygopalatine fossa communications is TRUE?",
+                      "options": [
+                        "Inferior orbital fissure connects to the nasal cavity.",
+                        "Sphenopalatine foramen connects to the oral cavity.",
+                        "Pterygomaxillary fissure connects to the infratemporal fossa.",
+                        "Foramen rotundum connects to the orbit.",
+                        "Palatine canals communicate with the middle cranial fossa."
+                      ],
+                      "correct": 2,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-1-24",
+                      "question": "24 Which one of the following statements concerning the trigeminal nerve is FALSE?",
+                      "options": [
+                        "It is cranial nerve V.",
+                        "It supplies the scalp anterior to the vertex.",
+                        "The mandibular division supplies muscles derived from the first pharyngeal arch.",
+                        "The areas over the parotid region are supplied by the great auricular nerve (anterior rami of C2 & C3).",
+                        "The maxillary nerve (V2) is the smallest of the three divisions."
+                      ],
+                      "correct": 4,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-1-25",
+                      "question": "25 Which one of the following statements concerning the ciliary ganglion is TRUE according to the provided notes?",
+                      "options": [
+                        "It is suspended from V2 inside the pterygopalatine fossa.",
+                        "It lies within the orbit between the optic nerve and the lateral rectus muscle.",
+                        "It is implicated in hay fever (allergic rhinitis).",
+                        "It is a superficial relation of the buccinator muscle.",
+                        "It drains the facial veins into the cavernous sinus."
+                      ],
+                      "correct": 1,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    }
+                  ]
+                },
+                {
+                  "id": "d1yrvfpmw-2",
+                  "title": "كويز 2",
+                  "minutes": null,
+                  "questions": [
+                    {
+                      "id": "d1yrvfpmw-2-1",
+                      "question": "### 1 Which one of the following statements regarding the arterial supply of the scalp is TRUE?",
+                      "options": [
+                        "The supratrochlear and supraorbital arteries arise from the facial artery.",
+                        "The occipital artery is a branch of the internal carotid artery.",
+                        "The superficial temporal artery is a terminal branch of the external carotid artery.",
+                        "The posterior auricular artery arises from the ophthalmic artery.",
+                        "Scalp arteries rarely anastomose near the vertex."
+                      ],
+                      "correct": 2,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-2-2",
+                      "question": "### 2 Which one of the following statements concerning the structures within the parotid gland is FALSE?",
+                      "options": [
+                        "The facial nerve is the most superficial structure within the gland.",
+                        "The retromandibular vein lies intermediate.",
+                        "The external carotid artery is the most superficial structure within the gland.",
+                        "Intraparotid lymph nodes are present throughout the substance of the gland.",
+                        "The external carotid artery divides within the gland into the superficial temporal and maxillary arteries."
+                      ],
+                      "correct": 2,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-2-3",
+                      "question": "### 3 Which one of the following statements regarding the scalp is FALSE?",
+                      "options": [
+                        "The posterior boundary of the scalp is formed by the superior nuchal lines.",
+                        "The lateral boundary of the scalp is formed by the superior temporal lines.",
+                        "The frontalis muscle inserts into the pericranium.",
+                        "A cephalhematoma is a subperiosteal hemorrhage confined by cranial sutures.",
+                        "The soft tissues of the scalp cover the calvaria."
+                      ],
+                      "correct": 2,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-2-4",
+                      "question": "### 4 Which one of the following statements concerning the masseter muscle is TRUE?",
+                      "options": [
+                        "It originates from the inferior nuchal line and inserts onto the zygomatic arch.",
+                        "It is a powerful elevator of the mandible and is important for clenching the teeth.",
+                        "Its motor innervation is supplied by the facial nerve.",
+                        "The parotid duct lies deep to the masseter muscle before entering the oral cavity.",
+                        "It inserts onto the medial surface of the mandibular ramus."
+                      ],
+                      "correct": 1,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-2-5",
+                      "question": "### 5 Which one of the following statements regarding the layers of the scalp is FALSE?",
+                      "options": [
+                        "The SCALP mnemonic identifies five layers.",
+                        "The epicranial aponeurosis forms the third layer.",
+                        "The loose areolar tissue is the \"danger area\" of the scalp.",
+                        "Emissary veins connect scalp veins with dural sinuses.",
+                        "The pericranium is firmly attached to most of the calvaria and loosely attached at sutures."
+                      ],
+                      "correct": 4,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-2-6",
+                      "question": "### 6 Which one of the following statements concerning the parotid gland is FALSE?",
+                      "options": [
+                        "Secretomotor supply originates from CN IX.",
+                        "Postganglionic fibers travel via the auriculotemporal nerve after synapsing in the otic ganglion.",
+                        "The parotid duct opens opposite the upper second molar.",
+                        "The common carotid artery is the vessel directly related posteromedially to the gland.",
+                        "Parotitis is often painful because inflammation causes tension within the unyielding fascial capsule."
+                      ],
+                      "correct": 3,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-2-7",
+                      "question": "### 7 Which one of the following statements regarding the arterial supply of the scalp is FALSE?",
+                      "options": [
+                        "The scalp receives blood supply from branches of both the external and internal carotid arteries.",
+                        "The supraorbital and supratrochlear arteries arise from the ophthalmic artery.",
+                        "Scalp wounds often bleed profusely due to extensive arterial anastomoses in the connective tissue layer.",
+                        "The occipital artery is a posterior branch of the external carotid artery.",
+                        "The superficial temporal artery arises from the internal carotid artery."
+                      ],
+                      "correct": 4,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-2-8",
+                      "question": "### 8 Which one of the following statements regarding cephalhematoma is TRUE?",
+                      "options": [
+                        "It crosses cranial suture lines because it is a subaponeurotic hemorrhage.",
+                        "It is confined beneath the periosteum and typically involves only one cranial bone.",
+                        "It is caused by rupture of emissary veins inside the dural sinuses.",
+                        "Its posterior limit is the inferior nuchal line.",
+                        "It is a complication of parotidectomy."
+                      ],
+                      "correct": 1,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-2-9",
+                      "question": "### 9 Which one of the following statements concerning the structures within the parotid gland is TRUE?",
+                      "options": [
+                        "The facial nerve is the deepest structure within the gland.",
+                        "The external carotid artery lies superficial to the retromandibular vein.",
+                        "The retromandibular vein lies intermediate between the facial nerve and external carotid artery.",
+                        "Intraparotid lymph nodes are absent from the substance of the gland.",
+                        "Damage to the auriculotemporal nerve during parotidectomy is the only cause of facial paralysis."
+                      ],
+                      "correct": 2,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-2-10",
+                      "question": "### 10 Which one of the following statements concerning the masseter muscle is FALSE?",
+                      "options": [
+                        "Its origin is the zygomatic arch.",
+                        "Its insertion is the ramus and angle of the mandible.",
+                        "Its innervation is the masseteric nerve (V3).",
+                        "Weakness of jaw closure may occur following injury to the mandibular nerve.",
+                        "The anterior part of the masseter lies deep to the posterior portion of the buccinator muscle."
+                      ],
+                      "correct": 4,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-2-11",
+                      "question": "### 11 Which one of the following statements regarding the layers of the scalp is TRUE?",
+                      "options": [
+                        "Subaponeurotic hemorrhage occurs in the dense connective tissue layer.",
+                        "Infections of the loose areolar tissue may spread intracranially through emissary veins.",
+                        "The pericranium is the third layer of the scalp.",
+                        "Emissary veins connect the external carotid artery with the facial nerve.",
+                        "The scalp is rarely a site for sebaceous cysts."
+                      ],
+                      "correct": 1,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-2-12",
+                      "question": "### 12 Which one of the following statements concerning the parotid gland is TRUE?",
+                      "options": [
+                        "It is enclosed by a fascial capsule derived from the superficial cervical fascia.",
+                        "Its parasympathetic fibers synapse in the pterygopalatine ganglion.",
+                        "The mastoid process and styloid process, with their attached muscles, lie posteromedial to the gland.",
+                        "Its duct opens opposite the lower first molar.",
+                        "Its internal structure is limited to the external carotid artery alone."
+                      ],
+                      "correct": 2,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-2-13",
+                      "question": "### 13 Which one of the following statements regarding the boundaries of the scalp is FALSE?",
+                      "options": [
+                        "Anteriorly it extends from the supraorbital margins.",
+                        "Posteriorly it extends to the superior nuchal lines.",
+                        "Laterally it reaches the superior temporal lines.",
+                        "The frontalis muscle originates from the skin and superficial fascia of the eyebrows and root of the nose.",
+                        "Anatomically, the posterior limit of the scalp is the inferior nuchal lines."
+                      ],
+                      "correct": 4,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-2-14",
+                      "question": "### 14 Which one of the following statements regarding the arterial supply of the scalp is FALSE?",
+                      "options": [
+                        "The posterior auricular artery arises from the external carotid artery.",
+                        "The supraorbital artery is a branch of the ophthalmic artery.",
+                        "The supratrochlear artery arises from a branch of the internal carotid artery.",
+                        "The superficial temporal artery is a posterior branch of the external carotid artery.",
+                        "The scalp arteries form extensive anastomoses."
+                      ],
+                      "correct": 3,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-2-15",
+                      "question": "### 15 Which one of the following statements concerning the loose areolar tissue layer of the scalp is FALSE?",
+                      "options": [
+                        "It is the \"danger area\" of the scalp.",
+                        "Blood or infection can spread widely within this potential space.",
+                        "Emissary veins traverse this layer.",
+                        "Intracranial spread from this layer may result in meningitis or dural venous sinus thrombosis.",
+                        "It is firmly attached to the cranial sutures like the pericranium."
+                      ],
+                      "correct": 4,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-2-16",
+                      "question": "### 16 Which one of the following statements concerning the parotid gland is FALSE?",
+                      "options": [
+                        "A tough fascial capsule surrounds the gland.",
+                        "The facial nerve traverses the gland.",
+                        "Damage to the facial nerve is a major risk during parotidectomy and may result in facial paralysis.",
+                        "The internal carotid artery is related posteromedially.",
+                        "The superficial temporal and maxillary arteries lie superficial to the retromandibular vein."
+                      ],
+                      "correct": 4,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-2-17",
+                      "question": "### 17 Which one of the following statements concerning the masseter muscle is FALSE?",
+                      "options": [
+                        "It is one of the primary muscles of mastication.",
+                        "It inserts onto the lateral surface of the mandibular ramus and angle.",
+                        "The parotid duct and parotid facial process lie superficial to the muscle.",
+                        "Its function is depression of the mandible.",
+                        "It receives motor innervation from a branch of V3."
+                      ],
+                      "correct": 3,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-2-18",
+                      "question": "### 18 Which one of the following statements regarding the scalp is TRUE?",
+                      "options": [
+                        "The epicranial aponeurosis is the second layer of the scalp.",
+                        "The pericranium is firmly attached mainly at cranial sutures.",
+                        "The supraorbital arteries arise directly from the external carotid artery.",
+                        "The posterior boundary of the scalp is the external occipital protuberance only.",
+                        "Cephalhematoma typically involves all cranial bones simultaneously."
+                      ],
+                      "correct": 1,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-2-19",
+                      "question": "### 19 Which one of the following statements concerning the parotid gland innervation is FALSE?",
+                      "options": [
+                        "Secretomotor supply originates from CN IX.",
+                        "Parasympathetic fibers synapse in the otic ganglion.",
+                        "Postganglionic fibers travel via the auriculotemporal nerve.",
+                        "Postganglionic secretomotor fibers travel via the facial nerve trunk.",
+                        "The gland is traversed by the facial nerve."
+                      ],
+                      "correct": 3,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-2-20",
+                      "question": "### 20 Which one of the following statements regarding the scalp is FALSE?",
+                      "options": [
+                        "The scalp is a common site for sebaceous cysts.",
+                        "The loose areolar tissue layer is a potential space where subaponeurotic hemorrhage may occur.",
+                        "The emissary veins connect extracranial veins with intracranial venous sinuses.",
+                        "The pericranium is firmly attached to the outer surface of the calvaria.",
+                        "The frontalis muscle inserts into the epicranial aponeurosis."
+                      ],
+                      "correct": 3,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-2-21",
+                      "question": "### 21 Which one of the following statements concerning the clinical correlations in these notes is TRUE?",
+                      "options": [
+                        "Parotitis is painless because the fascial capsule expands freely.",
+                        "Injury to the mandibular nerve may cause weakness of jaw closure.",
+                        "Scalp wounds rarely bleed because the connective tissue layer is avascular.",
+                        "Emissary veins prevent meningitis after infections of the loose areolar tissue.",
+                        "Cephalhematoma is common in neonates following easy delivery with no suture limits."
+                      ],
+                      "correct": 1,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-2-22",
+                      "question": "### 22 Which one of the following statements concerning the vessels within the parotid gland is FALSE?",
+                      "options": [
+                        "The external carotid artery divides within the gland.",
+                        "Its terminal branches are the superficial temporal and maxillary arteries.",
+                        "The external carotid artery is the deepest structure within the gland.",
+                        "The retromandibular vein lies superficial to the facial nerve.",
+                        "The internal carotid artery is related posteromedially to the gland."
+                      ],
+                      "correct": 3,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-2-23",
+                      "question": "### 23 Which one of the following statements regarding the arterial supply of the scalp is TRUE?",
+                      "options": [
+                        "The occipital artery arises from the ophthalmic artery.",
+                        "The supraorbital and supratrochlear arteries arise from the ophthalmic artery.",
+                        "The posterior auricular artery is a branch of the internal carotid artery.",
+                        "The superficial temporal artery arises from the facial artery.",
+                        "The external carotid artery does not contribute to the scalp."
+                      ],
+                      "correct": 1,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-2-24",
+                      "question": "### 24 Which one of the following statements concerning the masseter muscle is TRUE?",
+                      "options": [
+                        "The parotid duct lies deep to the masseteric nerve.",
+                        "The anterior part of the masseter overlies the posterior portion of the buccinator muscle.",
+                        "Its origin is the superior nuchal line.",
+                        "Its motor innervation comes from the glossopharyngeal nerve.",
+                        "It is unrelated to clenching the teeth."
+                      ],
+                      "correct": 1,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-2-25",
+                      "question": "### 25 Which one of the following statements concerning the parotid gland capsule is TRUE?",
+                      "options": [
+                        "It is derived from the investing layer of deep cervical fascia.",
+                        "It allows unlimited expansion during parotitis.",
+                        "It is formed by the epicranial aponeurosis.",
+                        "It excludes the facial nerve from the gland.",
+                        "It lies exclusively deep to the external carotid artery."
+                      ],
+                      "correct": 0,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    }
+                  ]
+                },
+                {
+                  "id": "d1yrvfpmw-3",
+                  "title": "كويز 3",
+                  "minutes": null,
+                  "questions": [
+                    {
+                      "id": "d1yrvfpmw-3-1",
+                      "question": "### 1 Which one of the following statements concerning the pterion is FALSE?",
+                      "options": [
+                        "It is an H-shaped junction where the frontal, parietal, squamous temporal, and greater wing of the sphenoid bones meet.",
+                        "It is one of the thinnest and most vulnerable regions of the skull.",
+                        "The posterior division of the middle meningeal artery lies directly beneath the pterion.",
+                        "Fracture in this area may lacerate the anterior division of the middle meningeal artery, causing epidural hematoma.",
+                        "A patient with an epidural hematoma may experience a transient lucid interval followed by rapid neurological deterioration."
+                      ],
+                      "correct": 2,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-3-2",
+                      "question": "### 2 Which one of the following statements concerning the mandibular nerve (V3) is TRUE?",
+                      "options": [
+                        "It exits the cranial cavity through the foramen rotundum.",
+                        "Its anterior division is predominantly sensory.",
+                        "The nerve to mylohyoid arises from the lingual nerve.",
+                        "The medial pterygoid receives a branch directly from the main trunk of V3.",
+                        "Injury may cause jaw deviation toward the unaffected side."
+                      ],
+                      "correct": 3,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-3-3",
+                      "question": "### 3 Which one of the following structures is NOT found within the infratemporal fossa?",
+                      "options": [
+                        "Mandibular nerve and its branches.",
+                        "Otic ganglion (just below the foramen ovale).",
+                        "Middle superior alveolar nerve.",
+                        "Chorda tympani joining the lingual nerve.",
+                        "Tendon of the temporalis muscle."
+                      ],
+                      "correct": 2,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-3-4",
+                      "question": "### 4 Which one of the following statements concerning the muscles of mastication is FALSE?",
+                      "options": [
+                        "They are derived from the first pharyngeal arch and supplied by V3.",
+                        "Within the infratemporal fossa, the lateral pterygoid, medial pterygoid, and tendon of temporalis can be identified.",
+                        "The lateral pterygoid inserts into the pterygoid fovea on the neck of the mandible and TMJ capsule/disc.",
+                        "The medial pterygoid inserts exclusively on the angle of the mandible, not the medial surface of the ramus.",
+                        "Spasm of these muscles may result in trismus."
+                      ],
+                      "correct": 3,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-3-5",
+                      "question": "### 5 Which one of the following statements concerning the lateral pterygoid muscle is FALSE?",
+                      "options": [
+                        "It consists of superior and inferior heads.",
+                        "Its inferior head arises from the lateral surface of the lateral pterygoid plate.",
+                        "The auriculotemporal nerve characteristically surrounds the middle meningeal artery.",
+                        "The maxillary artery characteristically passes superficial to the upper head of the lateral pterygoid muscle.",
+                        "Abnormal function may contribute to TMJ dysfunction and jaw deviation during opening."
+                      ],
+                      "correct": 3,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-3-6",
+                      "question": "### 6 Which one of the following statements concerning the infratemporal fossa is TRUE?",
+                      "options": [
+                        "The middle superior alveolar nerve is a primary content of the fossa.",
+                        "The otic ganglion lies just above the foramen rotundum.",
+                        "The maxillary artery traverses the fossa.",
+                        "The chorda tympani joins the inferior alveolar nerve before entering the foramen ovale.",
+                        "Understanding its contents is irrelevant to dental anesthesia."
+                      ],
+                      "correct": 2,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-3-7",
+                      "question": "### 7 Which one of the following statements concerning the mandibular nerve is FALSE?",
+                      "options": [
+                        "It is the third and largest division of the trigeminal nerve.",
+                        "It contains both sensory and motor fibers.",
+                        "Its posterior division is predominantly sensory.",
+                        "The anterior division supplies all muscles of mastication.",
+                        "Injury may produce sensory loss over the lower face."
+                      ],
+                      "correct": 3,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-3-8",
+                      "question": "### 8 Which one of the following statements concerning the pterion is TRUE?",
+                      "options": [
+                        "Three bones meet at the pterion.",
+                        "The anterior division of the middle meningeal artery lies deep to the pterion.",
+                        "It is one of the thickest regions of the calvaria.",
+                        "Epidural hematoma in this area results from venous rupture in the subaponeurotic space.",
+                        "The lucid interval is caused by decreasing intracranial pressure."
+                      ],
+                      "correct": 1,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-3-9",
+                      "question": "### 9 Which one of the following statements concerning the medial pterygoid muscle is TRUE?",
+                      "options": [
+                        "It mirrors the masseter on the internal surface of the mandible.",
+                        "It receives its branch from the lingual nerve inside the orbit.",
+                        "It is supplied by the facial nerve.",
+                        "It inserts into the articular disc of the TMJ.",
+                        "It is derived from the second pharyngeal arch."
+                      ],
+                      "correct": 0,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-3-10",
+                      "question": "### 10 Which one of the following statements concerning the lateral pterygoid muscle is TRUE?",
+                      "options": [
+                        "It is the principal protractor of the mandible.",
+                        "It is unrelated to the pterygoid venous plexus.",
+                        "Its deep relations exclude the mandibular nerve.",
+                        "It has no role in depression or side-to-side movements of the mandible.",
+                        "Its inferior head arises from the medial surface of the lateral pterygoid plate."
+                      ],
+                      "correct": 0,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-3-11",
+                      "question": "### 11 Which one of the following statements concerning the nerve to mylohyoid is TRUE?",
+                      "options": [
+                        "It arises from the main trunk of V2.",
+                        "It arises from the inferior alveolar nerve before it enters the mandibular foramen.",
+                        "It travels with the chorda tympani through the foramen rotundum.",
+                        "It is a purely parasympathetic branch of the otic ganglion.",
+                        "It supplies the lateral pterygoid muscle."
+                      ],
+                      "correct": 1,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-3-12",
+                      "question": "### 12 Which one of the following statements concerning the muscles of mastication is TRUE?",
+                      "options": [
+                        "They receive vascular supply primarily from muscular branches of the maxillary artery.",
+                        "They are supplied by the ophthalmic division (V1).",
+                        "Spasm causes facial paralysis without limiting mouth opening.",
+                        "The medial pterygoid inserts only onto the neck of the mandible.",
+                        "None of them can be identified within the infratemporal fossa."
+                      ],
+                      "correct": 0,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-3-13",
+                      "question": "### 13 Which one of the following statements concerning the middle superior alveolar nerve is TRUE according to these notes?",
+                      "options": [
+                        "It is a branch of the mandibular division (V3).",
+                        "It is primarily associated with the infraorbital canal and supplies the premolar region of the maxilla.",
+                        "It is a content of the infratemporal fossa.",
+                        "It joins the lingual nerve inside the parotid gland.",
+                        "It lies directly beneath the pterion."
+                      ],
+                      "correct": 1,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-3-14",
+                      "question": "### 14 Which one of the following statements concerning the lateral pterygoid muscle is FALSE?",
+                      "options": [
+                        "It plays an essential role in depression, protrusion, and side-to-side movements of the mandible.",
+                        "The pterygoid venous plexus is closely related to the muscle.",
+                        "The auriculotemporal nerve passes posteriorly and divides to encircle the middle meningeal artery.",
+                        "Deep to the muscle lies the mandibular nerve.",
+                        "It inserts entirely into the angle of the mandible like the medial pterygoid."
+                      ],
+                      "correct": 4,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-3-15",
+                      "question": "### 15 Which one of the following statements concerning the mandibular nerve divisions is FALSE?",
+                      "options": [
+                        "After passing through the foramen ovale, V3 divides into anterior and posterior divisions.",
+                        "The smaller anterior division is mainly motor.",
+                        "The larger posterior division is predominantly sensory.",
+                        "The medial pterygoid receives a branch directly from the main trunk of V3.",
+                        "The anterior division supplies the mylohyoid and anterior belly of digastric via the inferior alveolar nerve."
+                      ],
+                      "correct": 4,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-3-16",
+                      "question": "### 16 Which one of the following statements concerning the infratemporal fossa contents is FALSE?",
+                      "options": [
+                        "V3 and its branches occupy the infratemporal fossa.",
+                        "Otic ganglion lies just below the foramen ovale.",
+                        "Chorda tympani joins the lingual nerve.",
+                        "Maxillary artery traverses the fossa.",
+                        "Middle superior alveolar nerve lies directly beneath the pterion."
+                      ],
+                      "correct": 4,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-3-17",
+                      "question": "### 17 Which one of the following statements concerning trismus is TRUE?",
+                      "options": [
+                        "It is caused by spasm of the muscles of mastication.",
+                        "It facilitates oral examination and airway management.",
+                        "It is caused by fracture of the pterion alone.",
+                        "It results from injury to the optic nerve.",
+                        "It is a normal anatomical variation of the lateral pterygoid."
+                      ],
+                      "correct": 0,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-3-18",
+                      "question": "### 18 Which one of the following statements concerning the pterion is FALSE?",
+                      "options": [
+                        "Four bones meet at the pterion.",
+                        "It is an important neurosurgical landmark.",
+                        "It is a common site of epidural hemorrhage.",
+                        "Injury to the middle meningeal artery here causes rapid accumulation of blood in the subdural space.",
+                        "Anterior division of the middle meningeal artery lies beneath it."
+                      ],
+                      "correct": 3,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-3-19",
+                      "question": "### 19 Which one of the following statements concerning the lateral pterygoid and maxillary artery is TRUE?",
+                      "options": [
+                        "The maxillary artery's relationship is primarily described in relation to the lower head and demonstrates anatomical variation.",
+                        "The maxillary artery always passes superficial to the upper head.",
+                        "The maxillary artery arises from the inferior alveolar nerve.",
+                        "The maxillary artery enters the infratemporal fossa through the foramen rotundum.",
+                        "The maxillary artery is a sensory branch of V3."
+                      ],
+                      "correct": 0,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-3-20",
+                      "question": "### 20 Which one of the following statements concerning the clinical correlations of V3 injury is FALSE?",
+                      "options": [
+                        "May produce sensory loss over the lower face.",
+                        "May produce weakness of mastication.",
+                        "May cause deviation of the jaw toward the affected side.",
+                        "May complicate oral examination or airway management if associated with spasm.",
+                        "Produces exclusively visual field defects without motor deficits."
+                      ],
+                      "correct": 4,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    }
+                  ]
+                },
+                {
+                  "id": "d1yrvfpmw-4",
+                  "title": "بنك الدكتور فهد ثوابة",
+                  "minutes": null,
+                  "questions": [
+                    {
+                      "id": "d1yrvfpmw-4-1",
+                      "question": "13 Which one of the following statements regarding the scalp is FALSE?",
+                      "options": [
+                        "The soft tissues of the scalp cover the calvaria.",
+                        "The superior temporal line forms the lateral boundary of the scalp.",
+                        "The inferior nuchal lines form the posterior boundary of the scalp.",
+                        "The frontalis muscle originates from the skin and subcutaneous tissue of the eyebrows.",
+                        "A cephalhematoma is limited by cranial sutures."
+                      ],
+                      "correct": 2,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-4-2",
+                      "question": "14 Which one of the following statements regarding the arterial supply of the scalp is FALSE?",
+                      "options": [
+                        "The superficial temporal artery is a terminal branch of the external carotid artery.",
+                        "The supratrochlear and supraorbital arteries arise from the facial artery.",
+                        "The occipital artery is a posterior branch of the external carotid artery.",
+                        "The posterior auricular artery arises from the external carotid artery.",
+                        "The scalp arteries anastomose extensively near the vertex."
+                      ],
+                      "correct": 1,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-4-3",
+                      "question": "15 Which one of the following statements regarding the scalp is FALSE?",
+                      "options": [
+                        "The scalp is a common site for sebaceous cysts.",
+                        "The epicranial aponeurosis constitutes the third layer of the scalp.",
+                        "The loose areolar tissue layer is a potential space in which subaponeurotic hemorrhage may occur.",
+                        "The pericranium is firmly attached to the outer surface of the calvaria.",
+                        "Emissary veins connect extracranial veins with intracranial venous sinuses."
+                      ],
+                      "correct": 3,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-4-4",
+                      "question": "16 Which one of the following statements concerning the structures within the parotid gland is FALSE?",
+                      "options": [
+                        "The facial nerve is the most superficial structure within the gland.",
+                        "The auriculotemporal nerve is the deepest structure within the gland.",
+                        "The superficial temporal and maxillary arteries lie superficial to their corresponding veins.",
+                        "Intraparotid lymph nodes are distributed throughout the substance of the gland.",
+                        "The retromandibular vein lies between the facial nerve and the external carotid artery."
+                      ],
+                      "correct": 2,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-4-5",
+                      "question": "17 Which one of the following statements concerning the parotid gland is FALSE?",
+                      "options": [
+                        "The mastoid process and styloid process, together with their attached muscles, lie posteromedial to the gland.",
+                        "The carotid sheath and its contents, including the common carotid artery, internal jugular vein, and the last four cranial nerves, lie posteromedially.",
+                        "The gland receives secretomotor innervation from the glossopharyngeal nerve, with postganglionic fibers conveyed through the auriculotemporal nerve.",
+                        "The parotid duct opens into the oral cavity the upper second molar tooth.",
+                        "The parotid gland is enclosed within a tough fascial capsule."
+                      ],
+                      "correct": 1,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-4-6",
+                      "question": "18 Which one of the following statements concerning the masseter muscle is FALSE?",
+                      "options": [
+                        "The parotid duct and parotid facial process lie superficial to the masseter muscle.",
+                        "The masseter originates from the zygomatic arch and inserts onto the lateral surface of the ramus and angle of the mandible.",
+                        "The muscle is a powerful elevator of the mandible and is responsible for clenching the teeth.",
+                        "The anterior part of the masseter overlies the posterior portion of the buccinator muscle.",
+                        "The masseter muscle is supplied by the trigeminal nerve."
+                      ],
+                      "correct": 4,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-4-7",
+                      "question": "19 Which one of the following statements concerning the muscles of mastication is FALSE?",
+                      "options": [
+                        "The lateral pterygoid muscle inserts into the neck of the mandible and the articular disc of the temporomandibular joint.",
+                        "The muscles of mastication are supplied by the mandibular division of the trigeminal nerve, the nerve of the first pharyngeal arch.",
+                        "Three components of the muscles of mastication (two muscles and one tendon) can be identified within the infratemporal fossa.",
+                        "The muscles receive their blood supply from muscular branches of the second part of the maxillary artery.",
+                        "The medial pterygoid muscle inserts onto the medial surface of the angle of the mandible."
+                      ],
+                      "correct": 4,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-4-8",
+                      "question": "20 Which one of the following statements concerning the mandibular nerve is FALSE?",
+                      "options": [
+                        "The mandibular nerve is the nerve of the first pharyngeal arch.",
+                        "It supplies all of the muscles of mastication.",
+                        "Its larger posterior division is predominantly sensory; the nerve to mylohyoid originates from the inferior alveolar nerve.",
+                        "The anterior division is the smaller motor division and supplies all muscles of mastication.",
+                        "It is the third and largest division of the trigeminal nerve."
+                      ],
+                      "correct": 3,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-4-9",
+                      "question": "21 Which one of the following statements concerning the lateral pterygoid muscle is FALSE?",
+                      "options": [
+                        "The inferior head arises from the lateral surface of the lateral pterygoid plate.",
+                        "Deep to the muscle lies the mandibular nerve, which enters the infratemporal fossa through the foramen ovale.",
+                        "The pterygoid venous plexus passes through the substance of the muscle.",
+                        "The maxillary artery passes superficial to the upper head of the lateral pterygoid muscle.",
+                        "The auriculotemporal nerve passes posteriorly and divides to encircle the middle meningeal artery before entering the deep part of the parotid gland."
+                      ],
+                      "correct": 3,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-4-10",
+                      "question": "22 Which one of the following statements concerning the pterion is FALSE?",
+                      "options": [
+                        "The pterion is located on the floor of the temporal fossa, where the frontal, parietal, temporal, and sphenoid bones meet.",
+                        "It is one of the thinnest regions of the skull.",
+                        "The posterior division of the middle meningeal artery lies directly beneath the pterion.",
+                        "Fracture of the pterion may result in an epidural hematoma secondary to injury of the middle meningeal artery."
+                      ],
+                      "correct": 2,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-4-11",
+                      "question": "23 Which one of the following structures is NOT found within the infratemporal fossa?",
+                      "options": [
+                        "Otic ganglion",
+                        "Mandibular nerve",
+                        "Middle superior alveolar nerve",
+                        "Tendon of the temporalis muscle",
+                        "Chorda tympani joining the lingual nerve"
+                      ],
+                      "correct": 2,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-4-12",
+                      "question": "24 Which one of the following structures is NOT a content of the pterygopalatine fossa?",
+                      "options": [
+                        "Pterygopalatine ganglion",
+                        "Terminal part of the maxillary artery",
+                        "Ganglionic branches associated with the maxillary nerve",
+                        "Ciliary ganglion",
+                        "Maxillary nerve (V2)"
+                      ],
+                      "correct": 3,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-4-13",
+                      "question": "25 Which one of the following statements concerning the communications of the pterygopalatine fossa is FALSE?",
+                      "options": [
+                        "It communicates with the middle cranial fossa through the foramen rotundum.",
+                        "It communicates with the nasal cavity through the sphenopalatine foramen.",
+                        "It communicates with the oral cavity through the greater and lesser palatine canals and foramina.",
+                        "It communicates with the orbit through the superior orbital fissure.",
+                        "It communicates with the infratemporal fossa through the pterygomaxillary fissure."
+                      ],
+                      "correct": 3,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-4-14",
+                      "question": "26 Which one of the following statements concerning the dangerous area of the face is FALSE?",
+                      "options": [
+                        "It is bounded superiorly by the nasion.",
+                        "It includes the nose and the adjacent sides of the nose.",
+                        "It includes the lower lip.",
+                        "It communicates with the cavernous sinus through the superior and inferior ophthalmic veins.",
+                        "Infections arising in this region may spread intracranially."
+                      ],
+                      "correct": 2,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-4-15",
+                      "question": "27 Which one of the following statements concerning the superficial relations of the buccinator muscle is FALSE?",
+                      "options": [
+                        "Facial artery",
+                        "Common facial vein",
+                        "Buccal fat pad",
+                        "Buccal lymph node",
+                        "Masseter muscle posteriorly"
+                      ],
+                      "correct": 1,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "id": "d1yrvfpmw-4-16",
+                      "question": "28 Which one of the following statements concerning the trigeminal nerve is FALSE?",
+                      "options": [
+                        "The trigeminal nerve provides exclusively sensory innervation to the face.",
+                        "It supplies the scalp anterior to the vertex.",
+                        "It is the largest cranial nerve and consists of three divisions: ophthalmic, maxillary, and mandibular.",
+                        "The ophthalmic division is the smallest of the three divisions.",
+                        "The maxillary nerve passes through the foramen rotundum."
+                      ],
+                      "correct": 0,
+                      "explanation": "",
+                      "reference": "",
+                      "difficulty": "medium"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dx2vfppmy",
+          "facultyId": "f9zkrjpmv",
+          "name": "طب وجراحة",
+          "icon": "",
+          "subjects": []
+        }
+      ]
+    }
+  ]
+}
