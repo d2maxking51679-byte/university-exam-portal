@@ -238,7 +238,7 @@ $("logoutOwner").onclick = () => {
 
 async function initialize() {
   state.password = sessionStorage.getItem("owner-password") || "";
-  const configResponse = await fetch("/owner/config.json", { cache: "no-store" });
+  const configResponse = await fetch("./config.json", { cache: "no-store" });
   state.config = await configResponse.json();
   if (sessionStorage.getItem("owner-session") === "1") {
     $("ownerGate").classList.add("hidden");

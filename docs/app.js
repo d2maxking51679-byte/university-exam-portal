@@ -75,12 +75,12 @@ async function loadData() {
     let response = await fetch("/api/courses", { cache: "no-store" });
     if (response.ok) live = await response.json();
     else {
-      response = await fetch("/data/courses.json", { cache: "no-store" });
+      response = await fetch("./data/courses.json", { cache: "no-store" });
       if (!response.ok) throw new Error("تعذر تحميل بيانات البوابة");
       live = await response.json();
     }
     try {
-      const configResponse = await fetch("/portal-config.json", { cache: "no-store" });
+      const configResponse = await fetch("./portal-config.json", { cache: "no-store" });
       if (configResponse.ok) {
         const config = await configResponse.json();
         if (config.firebaseDatabase) {
@@ -129,7 +129,7 @@ async function sha256(value) {
 }
 
 async function requirePortalPassword() {
-  const response = await fetch("/portal-config.json", { cache: "no-store" });
+  const response = await fetch("./portal-config.json", { cache: "no-store" });
   if (!response.ok) throw new Error("تعذر تحميل إعدادات الدخول");
   const config = await response.json();
   const saved = sessionStorage.getItem("portal-unlocked") === "1";

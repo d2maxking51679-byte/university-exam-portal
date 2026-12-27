@@ -8,7 +8,7 @@ async function sha256(value) {
 }
 
 async function loadConfig() {
-  const response = await fetch("/admin/config.json", { cache: "no-store" });
+  const response = await fetch("./config.json", { cache: "no-store" });
   if (!response.ok) throw new Error("تعذر تحميل إعدادات الكلية");
   state.config = await response.json();
   $("facultyTitle").textContent = `إدارة ${state.config.facultyName}`;
@@ -20,7 +20,7 @@ async function loadProject() {
   if (draft) {
     state.project = JSON.parse(draft);
   } else {
-    const response = await fetch("/data/courses.json", { cache: "no-store" });
+    const response = await fetch("../data/courses.json", { cache: "no-store" });
     if (!response.ok) throw new Error("تعذر تحميل بيانات البوابة");
     state.project = await response.json();
   }
